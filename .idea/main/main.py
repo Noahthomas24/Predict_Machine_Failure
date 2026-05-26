@@ -38,10 +38,8 @@ print(df.columns) #Printing the columns. Very useful especially when testing on 
 
 
 
-# I want to average the last 5 readings on the machine, so that it doesnt show a random spike, but rather a progressive metric
 df = df.sort_values(by=['Product ID'])
 grouped = df.groupby('Product ID')
-print("Shape efter rolling windows og dropna:", df.shape)
 
 
 columns_to_drop = ["UDI", "Product ID","Type", "Failure Type"] #Making sure there are no columns with data that cant be read.
